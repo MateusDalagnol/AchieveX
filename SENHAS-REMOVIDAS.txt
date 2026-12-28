@@ -1,0 +1,6 @@
+As senhas foram retiradas deste repositorio. Nenhum valor aparece aqui.
+
+Arquivo que nao vai para o GitHub: .env (fica na raiz do projeto)
+Campos: DB_URL, DB_USERNAME, DB_PASSWORD, POSTGRES_PASSWORD, JWT_SECRET, JWT_EXPIRATION
+
+Para rodar o projeto, crie o .env com esses campos preenchidos.
